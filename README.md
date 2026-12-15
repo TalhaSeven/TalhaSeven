@@ -1,264 +1,102 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp">
+  <img alt="Talha Seven. I build the software businesses use every day: booking and operations systems, online stores and mobile apps." src="assets/hero-dark.webp" width="100%">
+</picture>
 
-<!-- HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58A6FF&height=230&section=header&text=Talha%20Seven&fontSize=55&fontColor=58A6FF&fontAlignY=32&desc=Full%20Stack%20Web%20Developer&descSize=22&descColor=c9d1d9&descAlignY=52&animation=fadeIn" width="100%" alt="Header"/>
+[Portfolio](https://www.talhaseven.com/en) · [LinkedIn](https://linkedin.com/in/talhaseven) · [Email](mailto:info@talhaseven.com)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&lines=%F0%9F%92%BB+5%2B+Years+of+Development+Experience;%E2%9A%9B%EF%B8%8F+React+%26+Next.js+Specialist;%F0%9F%94%A7+Node.js+%26+Express+Backend+Developer;%F0%9F%9B%92+Building+E-Commerce+Platforms;%F0%9F%9A%80+TypeScript+%7C+GraphQL+%7C+Docker)](https://git.io/typing-svg)
+<br>
 
-<br/>
+### Taxilos
 
-<a href="https://linkedin.com/in/talhaseven"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-<a href="https://medium.com/@talhaseven"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>&nbsp;
-<a href="https://talhaseven.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>&nbsp;
-<a href="mailto:talhaseven3@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
-<img src="https://komarev.com/ghpvc/?username=TalhaSeven&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile Views"/>
-
-</div>
-
-<br/>
-
-<!-- ABOUT ME -->
-<div align="center">
-  <h2>
-    <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30"/>
-    &nbsp;About Me&nbsp;
-    <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30"/>
-  </h2>
-</div>
-
-```typescript
-const talha: Developer = {
-  role: "Full Stack Web Developer",
-  experience: "5+ years",
-  location: "Germany 🇩🇪",
-  currentFocus: ["E-commerce Platforms", "AI-Powered Web Apps"],
-  languages: ["TypeScript", "JavaScript"],
-  frontend: ["React", "Next.js", "Redux", "Zustand"],
-  backend: ["Node.js", "Express", "GraphQL", "REST API"],
-  databases: ["MongoDB", "PostgreSQL", "MySQL", "Prisma"],
-  devOps: [ "AWS", "Vercel", "CI/CD"],
-  testing: ["Cypress"],
-  passions: ["Clean Architecture", "DX & UX", "Performance"],
-};
-```
-
-
-- 🔭 Currently building **production-ready e-commerce platforms**
-- 🌱 Exploring **Next.js 16, AI integrations & emerging web tech**
-- ✍️ Writing tech articles on **[Medium](https://medium.com/@talhaseven)**
-- 🤝 Open to collaborate on **challenging full-stack projects**
-- 💬 Ask me about **React, Node.js, TypeScript, GraphQL**
-- 🐳 Containerizing apps with **Docker & deploying on AWS**
-- ⚡ Fun fact: **Learning never ends in dev world**
-
-<br clear="both"/>
-
----
-
-<!-- FEATURED PROJECTS -->
-<div align="center">
-  <h2>
-    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="28"/>
-    &nbsp;Featured Projects&nbsp;
-    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="28"/>
-  </h2>
-</div>
-
-<div align="center">
-<h3>🚌 Lojiper - Bus Ticket Booking</h3>
-<a href="https://lojiper-new-task.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live_Preview-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
-<a href="https://github.com/TalhaSeven/lojiper-new-task" target="_blank"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
-<p>Full-featured bus ticket booking system with <strong>real-time seat selection</strong>, gender-based seating rules, payment simulation & glassmorphism UI.</p>
-<p>
-<img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Context_API-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-</p>
-
-<br/>
-
-<h3>🏠 Inohom - Smart Home Panel</h3>
-<a href="https://inohom-new-task.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live_Preview-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
-<a href="https://github.com/TalhaSeven/inohom-new-task" target="_blank"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
-<p>Smart home scenario control panel with <strong>automated device workflows</strong>, drag-and-drop ordering, delay timers & filtering.</p>
-<p>
-<img src="https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Hooks-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-</p>
-
-<br/>
-
-<h3>📋 Kanbon Board</h3>
-<a href="https://kanbon-board.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live_Preview-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
-<a href="https://github.com/TalhaSeven/KanbonBoard" target="_blank"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
-<p>Trello-like project management board with <strong>drag-and-drop</strong> columns & tasks, inline editing and fully responsive UI.</p>
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/dnd--kit-FF6B6B?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-</p>
-
-<br/>
-
-<h3>🛢️ Drill AI - Intelligence Platform</h3>
-<a href="https://oil-drilling-dashboard-blue.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live_Preview-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
-<a href="https://github.com/TalhaSeven" target="_blank"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
-<p>AI-powered oil drilling intelligence dashboard with <strong>well monitoring</strong>, data visualization & integrated AI chatbot.</p>
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/AI_Integration-FF6F00?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data_Viz-4FC08D?style=flat-square&logo=chart.js&logoColor=white"/>
-</p>
-
-</div>
-
----
-
-<!-- TECH STACK -->
-<div align="center">
-  <h2>
-    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="28"/>
-    &nbsp;Tech Stack&nbsp;
-    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="28"/>
-  </h2>
-</div>
-
-<div align="center">
-
-<br/>
-<details open>
-<summary><b>🎨 Frontend</b></summary>
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/>
-<img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logoColor=white" alt="Zustand"/>
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL"/>
-</details>
-
-<br/>
-<details open>
-<summary><b>🔧 Backend</b></summary>
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL"/>
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
-</details>
-
-<br/>
-<details open>
-<summary><b>🗄️ Databases</b></summary>
-
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-</details>
-
-<br/>
-<details open>
-<summary><b>💅 Styling & UI</b></summary>
-
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind"/>
-<img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui"/>
-<img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radix-ui&logoColor=white" alt="Radix UI"/>
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion"/>
-<img src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SASS"/>
-<img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="MUI"/>
-<img src="https://img.shields.io/badge/Styled_Components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white" alt="Styled Components"/>
-</details>
-
-<br/>
-<details open>
-<summary><b>🧪 Testing</b></summary>
-<img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress"/>
-</details>
-
-<br/>
-<details open>
-<summary><b>🐳 DevOps & Cloud</b></summary>
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions"/>
-</details>
-<br/>
-<details open>
-<summary><b>🛠️ Tools</b></summary>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-</details>
-
-</div>
-
----
-
-<!-- GITHUB ANALYTICS -->
-<div align="center">
-  <h2>📊 GitHub Analytics</h2>
-</div>
-
-<div align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=TalhaSeven&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="95%" alt="GitHub Streak"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TalhaSeven&theme=github-dark&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=c9d1d9&area=true&area_color=58A6FF" width="95%" alt="Contribution Graph"/>
-</div>
-
----
-
-<!-- SNAKE -->
-<div align="center">
-  <h2>🐍 Snake Eating My Contributions</h2>
-</div>
-
-<div align="center">
+<a href="https://www.talhaseven.com/en/projects/taxilos">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TalhaSeven/TalhaSeven/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TalhaSeven/TalhaSeven/output/github-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/TalhaSeven/TalhaSeven/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/taxilos-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/taxilos-light.webp">
+    <img alt="Taxilos website on a desktop browser next to the online booking form on a phone" src="assets/taxilos-dark.webp" width="100%">
   </picture>
-</div>
+</a>
 
----
-<!-- DEV QUOTE -->
-<div align="center">
-  <h2>💡 Random Dev Quote</h2>
-</div>
+A booking and operations system for a taxi and patient transport company with four branches in Münsterland. Customers see an estimated fare and book on the website, drivers run their trips from their phones, and the office manages bookings, vehicles, cash and invoices from one panel.
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote"/>
-</div>
+[Visit the site](https://taxilos.de) · [Read the case study](https://www.talhaseven.com/en/projects/taxilos)
 
----
+<br>
 
-<!-- FOOTER -->
-<div align="center">
+### Bergaz Operations System
 
-<h3>
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"/>
-  &nbsp;Let's Connect & Build Together&nbsp;
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"/>
-</h3>
-<p>Find all contact links at the top section.</p>
+<a href="https://www.talhaseven.com/en/projects/bergaz-operasyon">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bergaz-ops-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/bergaz-ops-light.webp">
+    <img alt="Timeline from 2007 to August 2026: a dairy's 19-year-old desktop program replaced by four apps for milk intake, quality, stock and management" src="assets/bergaz-ops-dark.webp" width="100%">
+  </picture>
+</a>
 
+An internal system for a dairy in Ezine: milk intake, producer accounts and payments, milk quality and production, product stock, and a summary management checks on the phone. It replaced the desktop program the dairy had used since 2007.
 
-⭐ From [TalhaSeven](https://github.com/TalhaSeven) with ❤️
+[Read the case study](https://www.talhaseven.com/en/projects/bergaz-operasyon)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58A6FF&height=120&section=footer" width="100%" alt="Footer"/>
+<br>
 
-</div>
+### Bergaz Gıda
+
+<a href="https://www.talhaseven.com/en/projects/bergaz-gida">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bergaz-gida-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/bergaz-gida-light.webp">
+    <img alt="Bergaz Gıda online store home page" src="assets/bergaz-gida-dark.webp" width="100%">
+  </picture>
+</a>
+
+An online store for a cheese producer: card payment, order tracking without signing up, and one panel for orders, stock, returns and campaigns. It runs at a preview address and is ready to move to the main one.
+
+[Read the case study](https://www.talhaseven.com/en/projects/bergaz-gida)
+
+<br>
+
+### Inner Hunt
+
+<a href="https://www.talhaseven.com/en/projects/inner-hunt">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/inner-hunt-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/inner-hunt-light.webp">
+    <img alt="Three Inner Hunt screens: a name page, Today and the library" src="assets/inner-hunt-dark.webp" width="100%">
+  </picture>
+</a>
+
+An iOS and Android app with one of the names of God each day, verses and a home screen widget. It works offline, with no account and no ads.
+
+[Visit the site](https://www.innerhunt.com/) · [Read the case study](https://www.talhaseven.com/en/projects/inner-hunt)
+
+<br>
+
+### More work
+
+- **[VAP Turizm](https://vapturizm.com)**: a Turkish, English and German site for a VIP transfer company in Izmir. Guests send their route in their own language, and the company replies with a price and payment link from one panel.
+- **[Görev Kahramanı](https://www.gorevkahramani.com/)**: an iOS and Android app where parents set tasks and children earn stars and badges. Pre-launch.
+- **Ops Panel**: an internal tool that checks the 24 sites my team at [TemCraftTech](https://www.temcrafttech.com/) maintains every night: domains, certificates, uptime and search visibility.
+
+All projects are on [talhaseven.com](https://www.talhaseven.com/en/projects).
+
+<details>
+<summary>Earlier demos</summary>
+<br>
+
+- **[Lojiper](https://github.com/TalhaSeven/lojiper-new-task)**: bus ticket booking with seat selection and seating rules. Next.js, TypeScript
+- **[Inohom](https://github.com/TalhaSeven/inohom-new-task)**: smart home scenario panel with drag-and-drop ordering and delay timers. Next.js, TypeScript
+- **[Kanbon Board](https://github.com/TalhaSeven/KanbonBoard)**: drag-and-drop project board with inline editing. React, dnd-kit
+- **[Drill AI](https://github.com/TalhaSeven/oil-drilling-dashboard)**: oil well monitoring dashboard with charts and a chat assistant. [Live demo](https://oil-drilling-dashboard-blue.vercel.app)
+
+</details>
+
+<br>
+
+### Stack
+
+TypeScript · Next.js · React · React Native and Expo · Node.js · PostgreSQL · Drizzle · Prisma · Supabase · Tailwind CSS · Python
+
+<br>
+
+Izmir, Türkiye · working with businesses in Germany, Europe and Türkiye · [Medium](https://medium.com/@talhaseven)
